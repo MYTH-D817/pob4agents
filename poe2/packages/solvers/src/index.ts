@@ -12,6 +12,11 @@ export {
   replayBlueflame,
 } from "./blueflame.js";
 export {
+  type EarthshatterDpsEstimate,
+  type EarthshatterDpsInput,
+  estimateEarthshatterDps,
+} from "./earthshatter.js";
+export {
   applyInjectAllocatesToXml,
   detectKnownTriggerSkillFromText,
   type ExtremeCandidateInput,
